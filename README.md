@@ -26,6 +26,7 @@ I build AI products with a focus on interaction design — turning ideas into wo
 
 ### 💭 近日思考
 
+- [不到一年，MCP 为什么就被唱衰了？](https://mp.weixin.qq.com/s/sMwjorb2b3iHSSXjhr7j0g)
 - [GPT-6.3 横空出世，OpenAI 究竟是急了，还是藏得太深？](https://mp.weixin.qq.com/s/wTKeyKmknx7tmJ4GZsLfpw)
 
 ### 📫 联系
