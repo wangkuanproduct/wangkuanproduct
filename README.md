@@ -17,7 +17,6 @@ I build AI products with a focus on interaction design — turning ideas into wo
 | :--- | :--- | :--- |
 | [**Flying Free · 智点**](https://github.com/wangkuanproduct/flying-free) | 用中文或语音描述任务，在 Mac 上预览操作计划，确认后再执行。 | macOS · AI 桌面助手 |
 | [**QuickResearch**](https://github.com/wangkuanproduct/quickresearch) | 输入行业或竞品名称，整理公开证据，生成带来源的竞品分析报告。 | macOS · AI 研究工具 |
-| [**王宽的作品集**](https://github.com/wangkuanproduct/wkproduct) | 浏览我的 AI 产品案例和交互设计实践。[访问网站 ↗](https://wangkuanproduct.github.io/wkproduct/) | 产品设计 · 个人网站 |
 
 <!-- recent-projects:end -->
 
